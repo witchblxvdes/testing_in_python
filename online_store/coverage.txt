@@ -1,0 +1,114 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/1b340d24e176/testing_in_python/online_store
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 84 items
+
+tests/integration/test_checkout.py::test_complete_checkout PASSED        [  1%]
+tests/integration/test_checkout.py::test_checkout_facade_and_new_order PASSED [  2%]
+tests/integration/test_checkout.py::test_failed_payment_preserves_stock[False] PASSED [  3%]
+tests/integration/test_checkout.py::test_failed_payment_preserves_stock[failure1] PASSED [  4%]
+tests/integration/test_checkout.py::test_failed_payment_preserves_stock[failure2] PASSED [  5%]
+tests/integration/test_checkout.py::test_failed_payment_preserves_stock[failure3] PASSED [  7%]
+tests/integration/test_checkout.py::test_gateway_failure_integration PASSED [  8%]
+tests/integration/test_checkout.py::test_no_double_payment PASSED        [  9%]
+tests/integration/test_checkout.py::test_no_duplicate_pending_order PASSED [ 10%]
+tests/integration/test_checkout.py::test_failed_order_cannot_be_repaid PASSED [ 11%]
+tests/integration/test_checkout.py::test_recheck_availability[missing-before_creation] PASSED [ 13%]
+tests/integration/test_checkout.py::test_recheck_availability[missing-before_payment] PASSED [ 14%]
+tests/integration/test_checkout.py::test_recheck_availability[stock-before_creation] PASSED [ 15%]
+tests/integration/test_checkout.py::test_recheck_availability[stock-before_payment] PASSED [ 16%]
+tests/integration/test_checkout.py::test_cart_changed_before_payment PASSED [ 17%]
+tests/integration/test_checkout.py::test_prices_fixed_at_creation PASSED [ 19%]
+tests/integration/test_checkout.py::test_dependency_injection_and_independence PASSED [ 20%]
+tests/unit/test_cart.py::test_invalid_repository PASSED                  [ 21%]
+tests/unit/test_cart.py::test_add_and_total PASSED                       [ 22%]
+tests/unit/test_cart.py::test_invalid_add[0-ValueError] PASSED           [ 23%]
+tests/unit/test_cart.py::test_invalid_add[-1-ValueError] PASSED          [ 25%]
+tests/unit/test_cart.py::test_invalid_add[True-TypeError] PASSED         [ 26%]
+tests/unit/test_cart.py::test_invalid_add[1.5-TypeError] PASSED          [ 27%]
+tests/unit/test_cart.py::test_invalid_add[11-ValueError] PASSED          [ 28%]
+tests/unit/test_cart.py::test_cumulative_stock_limit PASSED              [ 29%]
+tests/unit/test_cart.py::test_unknown_product PASSED                     [ 30%]
+tests/unit/test_cart.py::test_update[1] PASSED                           [ 32%]
+tests/unit/test_cart.py::test_update[7] PASSED                           [ 33%]
+tests/unit/test_cart.py::test_update[10] PASSED                          [ 34%]
+tests/unit/test_cart.py::test_invalid_update[0-ValueError] PASSED        [ 35%]
+tests/unit/test_cart.py::test_invalid_update[-1-ValueError] PASSED       [ 36%]
+tests/unit/test_cart.py::test_invalid_update[True-TypeError] PASSED      [ 38%]
+tests/unit/test_cart.py::test_invalid_update[11-ValueError] PASSED       [ 39%]
+tests/unit/test_cart.py::test_update_missing_cart_product PASSED         [ 40%]
+tests/unit/test_cart.py::test_remove_deleted_catalog_product PASSED      [ 41%]
+tests/unit/test_cart.py::test_invalid_remove[99-KeyError] PASSED         [ 42%]
+tests/unit/test_cart.py::test_invalid_remove[True-TypeError] PASSED      [ 44%]
+tests/unit/test_cart.py::test_invalid_remove[1-TypeError] PASSED         [ 45%]
+tests/unit/test_cart.py::test_empty_and_copy PASSED                      [ 46%]
+tests/unit/test_cart.py::test_deleted_product_total PASSED               [ 47%]
+tests/unit/test_orders.py::test_snapshot PASSED                          [ 48%]
+tests/unit/test_orders.py::test_create_order PASSED                      [ 50%]
+tests/unit/test_orders.py::test_missing_order[True-TypeError] PASSED     [ 51%]
+tests/unit/test_orders.py::test_missing_order[1-TypeError] PASSED        [ 52%]
+tests/unit/test_orders.py::test_missing_order[99-KeyError] PASSED        [ 53%]
+tests/unit/test_orders.py::test_empty_order PASSED                       [ 54%]
+tests/unit/test_orders.py::test_inconsistent_repository PASSED           [ 55%]
+tests/unit/test_orders.py::test_invalid_cart_data[0-ValueError] PASSED   [ 57%]
+tests/unit/test_orders.py::test_invalid_cart_data[True-TypeError] PASSED [ 58%]
+tests/unit/test_orders.py::test_overflow_total[1e+308] PASSED            [ 59%]
+tests/unit/test_orders.py::test_overflow_total[10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000] PASSED [ 60%]
+tests/unit/test_payment.py::test_payment_success[1] PASSED               [ 61%]
+tests/unit/test_payment.py::test_payment_success[0.5] PASSED             [ 63%]
+tests/unit/test_payment.py::test_payment_success[2150] PASSED            [ 64%]
+tests/unit/test_payment.py::test_invalid_payment[0-ValueError] PASSED    [ 65%]
+tests/unit/test_payment.py::test_invalid_payment[-1-ValueError] PASSED   [ 66%]
+tests/unit/test_payment.py::test_invalid_payment[True-TypeError] PASSED  [ 67%]
+tests/unit/test_payment.py::test_invalid_payment[50-TypeError] PASSED    [ 69%]
+tests/unit/test_payment.py::test_invalid_payment[nan-ValueError] PASSED  [ 70%]
+tests/unit/test_payment.py::test_invalid_payment[inf-ValueError] PASSED  [ 71%]
+tests/unit/test_payment.py::test_declined_payment PASSED                 [ 72%]
+tests/unit/test_payment.py::test_gateway_error[ConnectionError] PASSED   [ 73%]
+tests/unit/test_payment.py::test_gateway_error[TimeoutError] PASSED      [ 75%]
+tests/unit/test_products_repository.py::test_invalid_price[0-ValueError] PASSED [ 76%]
+tests/unit/test_products_repository.py::test_invalid_price[-1-ValueError] PASSED [ 77%]
+tests/unit/test_products_repository.py::test_invalid_price[True-TypeError] PASSED [ 78%]
+tests/unit/test_products_repository.py::test_invalid_price[50-TypeError] PASSED [ 79%]
+tests/unit/test_products_repository.py::test_invalid_price[nan-ValueError] PASSED [ 80%]
+tests/unit/test_products_repository.py::test_invalid_price[inf-ValueError] PASSED [ 82%]
+tests/unit/test_products_repository.py::test_invalid_stock[-1-ValueError] PASSED [ 83%]
+tests/unit/test_products_repository.py::test_invalid_stock[1.5-TypeError] PASSED [ 84%]
+tests/unit/test_products_repository.py::test_invalid_stock[True-TypeError] PASSED [ 85%]
+tests/unit/test_products_repository.py::test_invalid_product_fields[True-Laptop-TypeError] PASSED [ 86%]
+tests/unit/test_products_repository.py::test_invalid_product_fields[1-Laptop-TypeError] PASSED [ 88%]
+tests/unit/test_products_repository.py::test_invalid_product_fields[1-None-TypeError] PASSED [ 89%]
+tests/unit/test_products_repository.py::test_invalid_product_fields[1- -ValueError] PASSED [ 90%]
+tests/unit/test_products_repository.py::test_valid_product_and_price_update PASSED [ 91%]
+tests/unit/test_products_repository.py::test_repository_crud PASSED      [ 92%]
+tests/unit/test_products_repository.py::test_duplicate_preserves_original PASSED [ 94%]
+tests/unit/test_products_repository.py::test_repository_invalid_lookup[99-KeyError] PASSED [ 95%]
+tests/unit/test_products_repository.py::test_repository_invalid_lookup[True-TypeError] PASSED [ 96%]
+tests/unit/test_products_repository.py::test_repository_invalid_lookup[1-TypeError] PASSED [ 97%]
+tests/unit/test_products_repository.py::test_invalid_repository_object PASSED [ 98%]
+tests/unit/test_products_repository.py::test_repository_independence PASSED [100%]
+
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.12.16-final-0 _______________
+
+Name                                     Stmts   Miss  Cover   Missing
+----------------------------------------------------------------------
+app/__init__.py                              0      0   100%
+app/models/__init__.py                       0      0   100%
+app/models/order.py                         18      0   100%
+app/models/products.py                      38      0   100%
+app/online_store.py                         14      0   100%
+app/repositories/__init__.py                 0      0   100%
+app/repositories/product_repository.py      25      0   100%
+app/services/__init__.py                     0      0   100%
+app/services/cart_service.py                48      0   100%
+app/services/order_service.py               80      0   100%
+app/services/payment_service.py             20      0   100%
+----------------------------------------------------------------------
+TOTAL                                      243      0   100%
+Coverage HTML written to dir htmlcov
+============================== 84 passed in 0.22s ==============================
