@@ -1,6 +1,4 @@
-# Testing in Python — Task 17
-
-Two tasks have been completed: Bank Account (Unit Testing) and Online Store (Unit + Integration Testing). Tasks 3 and 4 are not included.
+Two tasks have been completed: Bank Account (Unit Testing) and Online Store (Unit + Integration Testing).
 
 ## Running from the Repository Root
 
