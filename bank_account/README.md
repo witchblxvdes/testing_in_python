@@ -1,5 +1,3 @@
-# Task 17
-
 ## Installation and Usage
 
 Open a terminal in this task directory. Python 3.12 or higher is required.
